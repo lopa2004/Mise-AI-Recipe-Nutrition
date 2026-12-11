@@ -1,0 +1,1018 @@
+[
+  {
+    "key": "rice",
+    "name": "Rice",
+    "category": "Staples",
+    "reference_unit": "kg",
+    "price": 70,
+    "reference_quantity": 1,
+    "aliases": [
+      "chawal",
+      "raw rice"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 59.5,
+    "price_high": 84.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "atta",
+    "name": "Wheat flour",
+    "category": "Staples",
+    "reference_unit": "kg",
+    "price": 45,
+    "reference_quantity": 1,
+    "aliases": [
+      "whole wheat flour",
+      "wheat flour"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 38.25,
+    "price_high": 54.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "poha",
+    "name": "Poha",
+    "category": "Staples",
+    "reference_unit": "kg",
+    "price": 55,
+    "reference_quantity": 1,
+    "aliases": [
+      "flattened rice"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 46.75,
+    "price_high": 66.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "oats",
+    "name": "Oats",
+    "category": "Staples",
+    "reference_unit": "kg",
+    "price": 150,
+    "reference_quantity": 1,
+    "aliases": [],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 127.5,
+    "price_high": 180.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "masoor_dal",
+    "name": "Masoor dal",
+    "category": "Pulses",
+    "reference_unit": "kg",
+    "price": 110,
+    "reference_quantity": 1,
+    "aliases": [
+      "red lentils",
+      "masoor"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 93.5,
+    "price_high": 132.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "moong_dal",
+    "name": "Moong dal",
+    "category": "Pulses",
+    "reference_unit": "kg",
+    "price": 130,
+    "reference_quantity": 1,
+    "aliases": [
+      "mung dal"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 110.5,
+    "price_high": 156.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "chana_dal",
+    "name": "Chana dal",
+    "category": "Pulses",
+    "reference_unit": "kg",
+    "price": 95,
+    "reference_quantity": 1,
+    "aliases": [],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 80.75,
+    "price_high": 114.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "chickpeas",
+    "name": "Chickpeas",
+    "category": "Pulses",
+    "reference_unit": "kg",
+    "price": 120,
+    "reference_quantity": 1,
+    "aliases": [
+      "chana",
+      "kabuli chana"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 102.0,
+    "price_high": 144.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "rajma",
+    "name": "Rajma",
+    "category": "Pulses",
+    "reference_unit": "kg",
+    "price": 140,
+    "reference_quantity": 1,
+    "aliases": [
+      "kidney beans"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 119.0,
+    "price_high": 168.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "potato",
+    "name": "Potato",
+    "category": "Vegetables",
+    "reference_unit": "kg",
+    "price": 30,
+    "reference_quantity": 1,
+    "aliases": [
+      "aloo"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 25.5,
+    "price_high": 36.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "onion",
+    "name": "Onion",
+    "category": "Vegetables",
+    "reference_unit": "kg",
+    "price": 40,
+    "reference_quantity": 1,
+    "aliases": [
+      "pyaz"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 34.0,
+    "price_high": 48.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "tomato",
+    "name": "Tomato",
+    "category": "Vegetables",
+    "reference_unit": "kg",
+    "price": 40,
+    "reference_quantity": 1,
+    "aliases": [
+      "tamatar"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 34.0,
+    "price_high": 48.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "spinach",
+    "name": "Spinach",
+    "category": "Vegetables",
+    "reference_unit": "kg",
+    "price": 40,
+    "reference_quantity": 1,
+    "aliases": [
+      "palak"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 34.0,
+    "price_high": 48.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "carrot",
+    "name": "Carrot",
+    "category": "Vegetables",
+    "reference_unit": "kg",
+    "price": 50,
+    "reference_quantity": 1,
+    "aliases": [
+      "gajar"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 42.5,
+    "price_high": 60.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "cabbage",
+    "name": "Cabbage",
+    "category": "Vegetables",
+    "reference_unit": "kg",
+    "price": 35,
+    "reference_quantity": 1,
+    "aliases": [
+      "patta gobhi"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 29.75,
+    "price_high": 42.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "cauliflower",
+    "name": "Cauliflower",
+    "category": "Vegetables",
+    "reference_unit": "kg",
+    "price": 45,
+    "reference_quantity": 1,
+    "aliases": [
+      "phool gobhi"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 38.25,
+    "price_high": 54.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "green_peas",
+    "name": "Green peas",
+    "category": "Vegetables",
+    "reference_unit": "kg",
+    "price": 100,
+    "reference_quantity": 1,
+    "aliases": [
+      "peas",
+      "matar"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 85.0,
+    "price_high": 120.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "capsicum",
+    "name": "Capsicum",
+    "category": "Vegetables",
+    "reference_unit": "kg",
+    "price": 80,
+    "reference_quantity": 1,
+    "aliases": [
+      "bell pepper"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 68.0,
+    "price_high": 96.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "brinjal",
+    "name": "Brinjal",
+    "category": "Vegetables",
+    "reference_unit": "kg",
+    "price": 45,
+    "reference_quantity": 1,
+    "aliases": [
+      "eggplant",
+      "baingan"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 38.25,
+    "price_high": 54.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "paneer",
+    "name": "Paneer",
+    "category": "Dairy",
+    "reference_unit": "kg",
+    "price": 320,
+    "reference_quantity": 1,
+    "aliases": [
+      "cottage cheese"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 272.0,
+    "price_high": 384.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "milk",
+    "name": "Milk",
+    "category": "Dairy",
+    "reference_unit": "litre",
+    "price": 60,
+    "reference_quantity": 1,
+    "aliases": [],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 51.0,
+    "price_high": 72.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "curd",
+    "name": "Curd",
+    "category": "Dairy",
+    "reference_unit": "kg",
+    "price": 80,
+    "reference_quantity": 1,
+    "aliases": [
+      "yogurt",
+      "dahi"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 68.0,
+    "price_high": 96.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "egg",
+    "name": "Egg",
+    "category": "Protein",
+    "reference_unit": "piece",
+    "price": 7,
+    "reference_quantity": 1,
+    "aliases": [
+      "eggs"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 5.95,
+    "price_high": 8.4,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "soy_chunks",
+    "name": "Soya chunks",
+    "category": "Protein",
+    "reference_unit": "kg",
+    "price": 140,
+    "reference_quantity": 1,
+    "aliases": [
+      "soy chunks"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 119.0,
+    "price_high": 168.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "chicken",
+    "name": "Chicken",
+    "category": "Protein",
+    "reference_unit": "kg",
+    "price": 240,
+    "reference_quantity": 1,
+    "aliases": [],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 204.0,
+    "price_high": 288.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "mustard_oil",
+    "name": "Mustard oil",
+    "category": "Oils",
+    "reference_unit": "litre",
+    "price": 160,
+    "reference_quantity": 1,
+    "aliases": [],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 136.0,
+    "price_high": 192.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "cooking_oil",
+    "name": "Cooking oil",
+    "category": "Oils",
+    "reference_unit": "litre",
+    "price": 145,
+    "reference_quantity": 1,
+    "aliases": [
+      "oil",
+      "vegetable oil",
+      "sunflower oil",
+      "refined oil"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 123.25,
+    "price_high": 174.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "salt",
+    "name": "Salt",
+    "category": "Essentials",
+    "reference_unit": "kg",
+    "price": 22,
+    "reference_quantity": 1,
+    "aliases": [],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 18.7,
+    "price_high": 26.4,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "sugar",
+    "name": "Sugar",
+    "category": "Essentials",
+    "reference_unit": "kg",
+    "price": 45,
+    "reference_quantity": 1,
+    "aliases": [],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 38.25,
+    "price_high": 54.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "turmeric",
+    "name": "Turmeric powder",
+    "category": "Spices",
+    "reference_unit": "kg",
+    "price": 300,
+    "reference_quantity": 1,
+    "aliases": [
+      "haldi"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 255.0,
+    "price_high": 360.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "cumin",
+    "name": "Cumin seeds",
+    "category": "Spices",
+    "reference_unit": "kg",
+    "price": 400,
+    "reference_quantity": 1,
+    "aliases": [
+      "jeera"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 340.0,
+    "price_high": 480.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "chilli_powder",
+    "name": "Chilli powder",
+    "category": "Spices",
+    "reference_unit": "kg",
+    "price": 280,
+    "reference_quantity": 1,
+    "aliases": [
+      "red chilli powder"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 238.0,
+    "price_high": 336.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "garam_masala",
+    "name": "Garam masala",
+    "category": "Spices",
+    "reference_unit": "kg",
+    "price": 500,
+    "reference_quantity": 1,
+    "aliases": [],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 425.0,
+    "price_high": 600.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "ginger",
+    "name": "Ginger",
+    "category": "Vegetables",
+    "reference_unit": "kg",
+    "price": 200,
+    "reference_quantity": 1,
+    "aliases": [
+      "adrak",
+      "fresh ginger"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 170.0,
+    "price_high": 240.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "garlic",
+    "name": "Garlic",
+    "category": "Vegetables",
+    "reference_unit": "kg",
+    "price": 300,
+    "reference_quantity": 1,
+    "aliases": [
+      "lahsun",
+      "fresh garlic"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 255.0,
+    "price_high": 360.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "green_chilli",
+    "name": "Green chilli",
+    "category": "Vegetables",
+    "reference_unit": "kg",
+    "price": 100,
+    "reference_quantity": 1,
+    "aliases": [
+      "hari mirch"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 85.0,
+    "price_high": 120.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "coriander_leaves",
+    "name": "Coriander leaves",
+    "category": "Vegetables",
+    "reference_unit": "kg",
+    "price": 100,
+    "reference_quantity": 1,
+    "aliases": [
+      "cilantro",
+      "dhaniya"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 85.0,
+    "price_high": 120.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "mushroom",
+    "name": "Mushroom",
+    "category": "Vegetables",
+    "reference_unit": "kg",
+    "price": 160,
+    "reference_quantity": 1,
+    "aliases": [
+      "button mushroom",
+      "white mushroom",
+      "mushrooms"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Initial curated reference estimate; verify locally",
+    "updated_at": "2026-11-15",
+    "price_low": 136.0,
+    "price_high": 192.0,
+    "price_basis": "Indicative central reference with ±15–20% planning band; user should verify locally"
+  },
+  {
+    "key": "ginger_paste",
+    "name": "Ginger paste",
+    "category": "Condiments",
+    "reference_unit": "kg",
+    "price": 420,
+    "reference_quantity": 1,
+    "price_low": 357.0,
+    "price_high": 504.0,
+    "aliases": [
+      "ginger puree",
+      "adrak paste"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "garlic_paste",
+    "name": "Garlic paste",
+    "category": "Condiments",
+    "reference_unit": "kg",
+    "price": 380,
+    "reference_quantity": 1,
+    "price_low": 323.0,
+    "price_high": 456.0,
+    "aliases": [
+      "lahsun paste",
+      "garlic puree"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "red_chilli_powder",
+    "name": "Red chilli powder",
+    "category": "Spices",
+    "reference_unit": "kg",
+    "price": 360,
+    "reference_quantity": 1,
+    "price_low": 306.0,
+    "price_high": 432.0,
+    "aliases": [
+      "lal mirch powder",
+      "chilli powder"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "black_pepper",
+    "name": "Black pepper",
+    "category": "Spices",
+    "reference_unit": "kg",
+    "price": 800,
+    "reference_quantity": 1,
+    "price_low": 680.0,
+    "price_high": 960.0,
+    "aliases": [
+      "black pepper powder",
+      "kali mirch"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "coriander_powder",
+    "name": "Coriander powder",
+    "category": "Spices",
+    "reference_unit": "kg",
+    "price": 220,
+    "reference_quantity": 1,
+    "price_low": 187.0,
+    "price_high": 264.0,
+    "aliases": [
+      "dhania powder"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "curry_leaves",
+    "name": "Curry leaves",
+    "category": "Herbs",
+    "reference_unit": "kg",
+    "price": 180,
+    "reference_quantity": 1,
+    "price_low": 153.0,
+    "price_high": 216.0,
+    "aliases": [
+      "kadi patta"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "lemon",
+    "name": "Lemon",
+    "category": "Fruits",
+    "reference_unit": "piece",
+    "price": 5,
+    "reference_quantity": 1,
+    "price_low": 4.25,
+    "price_high": 6.0,
+    "aliases": [
+      "lemons"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "tomato_puree",
+    "name": "Tomato puree",
+    "category": "Condiments",
+    "reference_unit": "kg",
+    "price": 140,
+    "reference_quantity": 1,
+    "price_low": 119.0,
+    "price_high": 168.0,
+    "aliases": [
+      "tomato paste"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "butter",
+    "name": "Butter",
+    "category": "Dairy",
+    "reference_unit": "kg",
+    "price": 520,
+    "reference_quantity": 1,
+    "price_low": 442.0,
+    "price_high": 624.0,
+    "aliases": [],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "coconut",
+    "name": "Coconut",
+    "category": "Vegetables",
+    "reference_unit": "piece",
+    "price": 35,
+    "reference_quantity": 1,
+    "price_low": 29.75,
+    "price_high": 42.0,
+    "aliases": [
+      "fresh coconut"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "coconut_milk",
+    "name": "Coconut milk",
+    "category": "Dairy alternatives",
+    "reference_unit": "litre",
+    "price": 180,
+    "reference_quantity": 1,
+    "price_low": 153.0,
+    "price_high": 216.0,
+    "aliases": [],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "soy_sauce",
+    "name": "Soy sauce",
+    "category": "Condiments",
+    "reference_unit": "litre",
+    "price": 180,
+    "reference_quantity": 1,
+    "price_low": 153.0,
+    "price_high": 216.0,
+    "aliases": [],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "vinegar",
+    "name": "Vinegar",
+    "category": "Condiments",
+    "reference_unit": "litre",
+    "price": 90,
+    "reference_quantity": 1,
+    "price_low": 76.5,
+    "price_high": 108.0,
+    "aliases": [],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "bread",
+    "name": "Bread",
+    "category": "Bakery",
+    "reference_unit": "kg",
+    "price": 100,
+    "reference_quantity": 1,
+    "price_low": 85.0,
+    "price_high": 120.0,
+    "aliases": [
+      "bread slices"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "maida",
+    "name": "Refined flour",
+    "category": "Staples",
+    "reference_unit": "kg",
+    "price": 55,
+    "reference_quantity": 1,
+    "price_low": 46.75,
+    "price_high": 66.0,
+    "aliases": [
+      "all purpose flour"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "cornflour",
+    "name": "Cornflour",
+    "category": "Staples",
+    "reference_unit": "kg",
+    "price": 100,
+    "reference_quantity": 1,
+    "price_low": 85.0,
+    "price_high": 120.0,
+    "aliases": [
+      "corn starch"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "mustard_seeds",
+    "name": "Mustard seeds",
+    "category": "Spices",
+    "reference_unit": "kg",
+    "price": 180,
+    "reference_quantity": 1,
+    "price_low": 153.0,
+    "price_high": 216.0,
+    "aliases": [
+      "rai",
+      "sarson"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "cumin_powder",
+    "name": "Cumin powder",
+    "category": "Spices",
+    "reference_unit": "kg",
+    "price": 450,
+    "reference_quantity": 1,
+    "price_low": 382.5,
+    "price_high": 540.0,
+    "aliases": [
+      "jeera powder"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "bay_leaf",
+    "name": "Bay leaf",
+    "category": "Spices",
+    "reference_unit": "kg",
+    "price": 500,
+    "reference_quantity": 1,
+    "price_low": 425.0,
+    "price_high": 600.0,
+    "aliases": [
+      "tej patta"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "cinnamon",
+    "name": "Cinnamon",
+    "category": "Spices",
+    "reference_unit": "kg",
+    "price": 600,
+    "reference_quantity": 1,
+    "price_low": 510.0,
+    "price_high": 720.0,
+    "aliases": [
+      "dalchini"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "cardamom",
+    "name": "Cardamom",
+    "category": "Spices",
+    "reference_unit": "kg",
+    "price": 2200,
+    "reference_quantity": 1,
+    "price_low": 1870.0,
+    "price_high": 2640.0,
+    "aliases": [
+      "elaichi"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  },
+  {
+    "key": "cloves",
+    "name": "Cloves",
+    "category": "Spices",
+    "reference_unit": "kg",
+    "price": 1200,
+    "reference_quantity": 1,
+    "price_low": 1020.0,
+    "price_high": 1440.0,
+    "aliases": [
+      "laung"
+    ],
+    "region": "Kolkata, West Bengal",
+    "source": "Indicative curated planning estimate; verify against local shop price",
+    "price_basis": "Indicative central reference with ±15–20% planning band; not a live quote",
+    "updated_at": "2026-11-15"
+  }
+]
